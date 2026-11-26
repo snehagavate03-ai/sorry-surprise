@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorryyy na dukarrrr 🐷</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffd6e7, #ffeef5, #ffc2dd);
+    font-family: 'Segoe UI', sans-serif;
+    padding: 20px;
+  }
+  .card {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 30px 20px;
+    border-radius: 28px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(255, 105, 180, 0.2);
+  }
+  h1 { color: #ff4f93; }
+  p { color: #bd477c; font-size: 18px; }
+  button {
+    background: #ff69a6;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    font-size: 18px;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 5px 12px #ffc0d9;
+    transition: 0.2s;
+  }
+  button:hover { transform: scale(1.06); background: #ff4f93; }
+  #messages {
+    display: none;
+    margin-top: 20px;
+    max-height: 300px;
+    overflow-y: auto;
+    padding: 10px;
+    background: #fff0f7;
+    border-radius: 15px;
+  }
+  .sorry {
+    color: #e84393;
+    font-size: 17px;
+    padding: 7px;
+    border-bottom: 1px dashed #ffc4df;
+  }
+  .heart { font-size: 25px; margin: 10px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="heart">🎀 💗 🐷 💗 🎀</div>
+  <h1>Ek chotu sa surprise! 🥺</h1>
+  <p>Click kar na... 👀</p>
+  <button onclick="openSurprise()">💌 Open Surprise 💌</button>
+  <div id="messages"></div>
+</div>
+<script>
+  function openSurprise() {
+    const box = document.getElementById("messages");
+    box.style.display = "block";
+    box.innerHTML = "";
+    for (let i = 1; i <= 100; i++) {
+      const message = document.createElement("div");
+      message.className = "sorry";
+      message.innerText = "🙉🐷 Sorryyy na dukarrrr...!! 🙉🐷";
+      box.appendChild(message);
+    }
+    document.querySelector("h1").innerText = "Aata maaf kar naaa 😭💗";
+    document.querySelector("p").innerText = "100 vela sorry! 🥺🎀";
+  }
+</script>
+</body>
+</html>
